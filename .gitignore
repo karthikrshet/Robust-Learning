@@ -51,3 +51,10 @@ Thumbs.db
 *.swo
 .vscode/
 .idea/
+
+# Local database and uploaded data (may contain personal data)
+storage/app.db
+storage/datasets/*
+!storage/datasets/*_iris_multiclass.csv
+!storage/datasets/*_wine_quality.csv
+!storage/datasets/*_breast_cancer.csv
