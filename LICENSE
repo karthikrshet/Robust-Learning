@@ -19,20 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-──────────────────────────────────────────────────────────────────────────────
-DATASET LICENSING NOTE
-
-The software license above applies to the WorldMap AI source code only.
-Datasets used by this project have separate licenses:
-
-  Natural Earth (naturalearthdata.com)
-    License: Public Domain
-    See: https://www.naturalearthdata.com/about/terms-of-use/
-
-Each dataset's license, version, source URL, and retrieval date is recorded in
-datasets/manifests/ and documented in DATA_SOURCES.md.
-
-This software license does not alter, extend, or override the licensing terms
-of any third-party dataset. Users must independently verify the terms of any
-dataset before use in derivative projects.
